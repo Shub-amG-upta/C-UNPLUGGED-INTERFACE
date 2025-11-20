@@ -1,0 +1,3 @@
+#SHUBHAM GUPTA 2025101158
+####TO COMPILE TYPE "make"
+**####TO RUN TYPE  ./run**

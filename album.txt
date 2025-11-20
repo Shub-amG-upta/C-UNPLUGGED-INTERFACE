@@ -1,0 +1,947 @@
+#ALBUM
+hindi
+1
+kesariya
+arijit singh
+181
+2
+tum hi ho
+arijit singh
+182
+3
+channa mereya
+arijit singh
+183
+4
+ghar se nikalte hi
+arijit singh
+184
+5
+rae jaa
+arijit singh
+185
+6
+phir mohabbat
+arijit singh
+186
+7
+samjhawan
+arijit singh
+187
+8
+muskurane
+arijit singh
+188
+9
+humdard
+arijit singh
+189
+10
+kaun tujhe
+arijit singh
+190
+11
+zinda
+arijit singh
+191
+12
+ae dil hai mushkil
+arijit singh
+192
+13
+sun raha hai na tu
+arijit singh
+193
+14
+pal
+arijit singh
+194
+15
+laal ishq
+arijit singh
+195
+16
+raat bhar
+arijit singh
+196
+17
+jeene laga hoon
+atif aslam
+197
+18
+teraa hone laga hoon
+atif aslam
+198
+19
+pyaar ki dawa
+atif aslam
+199
+20
+be intehaan
+atif aslam
+200
+21
+tu jaane na
+atif aslam
+201
+22
+o rangrez
+atif aslam
+202
+23
+dil mera
+atif aslam
+203
+24
+tu safar
+atif aslam
+204
+25
+tere bin
+atif aslam
+205
+26
+teraa yaar hoon
+atif aslam
+206
+27
+raataan lambiyan
+jubin nautiyal
+207
+28
+tum hi aana
+jubin nautiyal
+208
+29
+humnava mere
+jubin nautiyal
+209
+30
+lut gaye
+jubin nautiyal
+210
+31
+kuch to bata
+jubin nautiyal
+211
+32
+mera mann kehne laga
+jubin nautiyal
+212
+33
+kaabil hoon
+jubin nautiyal
+213
+34
+maana ke hum yaar nahin
+jubin nautiyal
+214
+35
+jag ghoomeya
+armaan malik
+215
+36
+after the party
+armaan malik
+216
+37
+jalebi baby (remix)
+armaan malik
+217
+38
+main rahoon ya na
+armaan malik
+218
+39
+bol do na zara
+armaan malik
+219
+40
+vaaste
+armaan malik
+220
+41
+fitoor
+armaan malik
+221
+42
+chale aana
+armaan malik
+222
+43
+ghoomar
+shreya ghoshal
+223
+44
+sun raha hai
+shreya ghoshal
+224
+45
+saibo
+shreya ghoshal
+225
+46
+deewani mastani
+shreya ghoshal
+226
+47
+tumhi ho bandhu
+shreya ghoshal
+227
+48
+barso re
+shreya ghoshal
+228
+49
+aankhon mein jalte
+shreya ghoshal
+229
+50
+aankh marey
+neha kakkar
+230
+51
+o saki saki
+neha kakkar
+231
+52
+dilbar
+neha kakkar
+232
+53
+karne laga
+neha kakkar
+233
+54
+chehra
+neha kakkar
+234
+55
+daru peeke
+neha kakkar
+235
+56
+mile ho tum
+neha kakkar
+236
+57
+filhall
+b praak
+237
+58
+tere mitti
+b praak
+238
+59
+balleo
+b praak
+239
+60
+baarishein
+b praak
+240
+61
+jindua
+papon
+241
+62
+manmarziyaan
+papon
+242
+63
+bulleya
+papon
+243
+64
+humdard (live)
+papon
+244
+65
+kamli
+sunidhi chauhan
+245
+66
+sheila ki jawani
+sunidhi chauhan
+246
+67
+dance pe chance
+sunidhi chauhan
+247
+68
+desi girl
+sunidhi chauhan
+248
+243
+love vibes
+justin bieber
+172
+#END
+#ALBUM
+punjabi
+69
+brown munde
+ap dhillon
+249
+70
+insane
+ap dhillon
+250
+71
+excuses
+ap dhillon
+251
+72
+majhail
+ap dhillon
+252
+73
+her
+ap dhillon
+253
+74
+tudh mai
+ap dhillon
+254
+75
+proper patola
+diljit dosanjh
+255
+76
+laembadgini
+diljit dosanjh
+256
+77
+do you know
+diljit dosanjh
+257
+78
+khal jayi na
+diljit dosanjh
+258
+79
+gurnam bhullar
+diljit dosanjh
+259
+80
+so high
+sidhu moose wala
+260
+81
+levelz
+sidhu moose wala
+261
+82
+295
+sidhu moose wala
+262
+83
+g wagon
+sidhu moose wala
+263
+84
+same beef
+sidhu moose wala
+264
+85
+badfella
+sidhu moose wala
+265
+86
+lehanga
+jass manak
+266
+87
+butterfly
+jass manak
+267
+88
+nakhre
+jass manak
+268
+89
+club
+jass manak
+269
+90
+wala
+jass manak
+270
+91
+high rated gabru
+guru randhawa
+271
+92
+laung laachi
+guru randhawa
+272
+93
+ban ja rani
+guru randhawa
+273
+94
+ladki beautiful
+guru randhawa
+274
+95
+made in india
+guru randhawa
+275
+96
+3 peg
+sharry maan
+276
+97
+hostel
+sharry maan
+277
+98
+yaaran da group
+sharry maan
+278
+99
+hara dil
+sharry maan
+279
+100
+sakhiyaan
+maninder buttar
+280
+101
+pani di gal
+maninder buttar
+281
+#END
+#ALBUM
+party
+402
+jugnu
+badshah
+220
+403
+buzz
+badshah
+221
+404
+genda phool remix
+badshah
+222
+405
+angreji beat
+yo yo honey singh
+223
+406
+desi kalakaar
+yo yo honey singh
+224
+407
+blue eyes
+yo yo honey singh
+225
+408
+let me love you
+dj snake
+226
+409
+magenta riddim
+dj snake
+227
+410
+taki taki
+dj snake
+228
+411
+faded
+alan walker
+229
+412
+alone
+alan walker
+230
+413
+on my way
+alan walker
+231
+414
+girls like you
+maroon 5
+232
+415
+moves like jagger
+maroon 5
+233
+416
+memories
+maroon 5
+234
+417
+sunflower
+post malone
+235
+418
+circles
+post malone
+236
+419
+rockstar
+post malone
+237
+420
+timber
+pitbull
+238
+421
+fireball
+pitbull
+239
+422
+roar
+katy perry
+240
+423
+dark horse
+katy perry
+241
+424
+uptown funk
+bruno mars
+242
+425
+just the way you are
+bruno mars
+243
+#END
+#ALBUM
+english
+102
+shape of you
+ed sheeran
+242
+103
+perfect
+ed sheeran
+243
+104
+photograph
+ed sheeran
+244
+105
+thinking out loud
+ed sheeran
+245
+106
+castle on the hill
+ed sheeran
+246
+107
+galway girl
+ed sheeran
+247
+108
+lego house
+ed sheeran
+248
+109
+bad habits
+ed sheeran
+249
+110
+sorry
+justin bieber
+250
+111
+love yourself
+justin bieber
+251
+112
+peaches
+justin bieber
+252
+113
+what do you mean
+justin bieber
+253
+114
+intentions
+justin bieber
+254
+115
+ghost
+justin bieber
+255
+116
+blinding lights
+the weeknd
+256
+117
+save your tears
+the weeknd
+257
+118
+starboy
+the weeknd
+258
+119
+can't feel my face
+the weeknd
+259
+120
+the hills
+the weeknd
+260
+121
+levitating
+dua lipa
+261
+122
+new rules
+dua lipa
+262
+123
+one kiss
+dua lipa
+263
+124
+dont start now
+dua lipa
+264
+125
+bad guy
+billie eilish
+265
+126
+ocean eyes
+billie eilish
+266
+127
+everything i wanted
+billie eilish
+267
+128
+bury a friend
+billie eilish
+268
+129
+love story
+taylor swift
+269
+130
+cardigan
+taylor swift
+270
+131
+anti hero
+taylor swift
+271
+132
+shake it off
+taylor swift
+272
+133
+blank space
+taylor swift
+273
+134
+you belong with me
+taylor swift
+274
+135
+yellow
+coldplay
+275
+136
+fix you
+coldplay
+276
+137
+viva la vida
+coldplay
+277
+138
+the scientist
+coldplay
+278
+139
+paradise
+coldplay
+279
+140
+clocks
+coldplay
+280
+141
+girls like you
+maroon 5
+281
+142
+memories
+maroon 5
+282
+143
+payphone
+maroon 5
+283
+144
+sugar
+maroon 5
+284
+145
+moves like jagger
+maroon 5
+285
+146
+sunflower
+post malone
+286
+147
+circles
+post malone
+287
+148
+rockstar
+post malone
+288
+149
+better now
+post malone
+289
+150
+god's plan
+drake
+290
+151
+hotline bling
+drake
+291
+152
+one dance
+drake
+292
+153
+in my feelings
+drake
+293
+154
+faded
+alan walker
+294
+155
+alone
+alan walker
+295
+156
+darkside
+alan walker
+296
+157
+on my way
+alan walker
+297
+158
+cheap thrills
+sia
+298
+159
+unstoppable
+sia
+299
+160
+chandelier
+sia
+300
+161
+believer
+imagine dragons
+301
+162
+radioactive
+imagine dragons
+302
+163
+demons
+imagine dragons
+303
+164
+thunder
+imagine dragons
+304
+165
+closer
+the chainsmokers
+305
+166
+something just like this
+the chainsmokers
+306
+167
+don't let me down
+the chainsmokers
+307
+168
+counting stars
+one republic
+308
+169
+apologize
+one republic
+309
+170
+secrets
+one republic
+310
+171
+i lived
+one republic
+311
+172
+dynamite
+bts
+312
+173
+boy with luv
+bts
+313
+174
+butter
+bts
+314
+175
+idol
+bts
+315
+176
+permission to dance
+bts
+316
+177
+kill this love
+blackpink
+317
+178
+how you like that
+blackpink
+318
+179
+boombayah
+blackpink
+319
+180
+ddu-du ddu-du
+blackpink
+320
+181
+let her go
+passenger
+321
+182
+count on me
+bruno mars
+322
+183
+just the way you are
+bruno mars
+323
+184
+uptown funk
+bruno mars
+324
+185
+wake me up
+avicii
+325
+186
+levels
+avicii
+326
+187
+hey jude
+beatles
+327
+188
+yesterday
+beatles
+328
+189
+let it be
+beatles
+329
+190
+timber
+pitbull
+330
+191
+fireball
+pitbull
+331
+192
+roar
+katy perry
+332
+193
+dark horse
+katy perry
+333
+194
+rockabye
+clean bandit
+334
+195
+taki taki
+dj snake
+335
+196
+magenta riddim
+dj snake
+336
+197
+let me love you
+dj snake
+337
+198
+sky full of stars
+coldplay
+338
+199
+shape of my heart
+sting
+339
+200
+i don’t care
+ed sheeran
+340
+#END
+#ALBUM
+softpunjabi
+225
+udaarian
+satinder sartaaj
+320
+#END
+#ALBUM
+softlyroatrip
+501
+udaa
+sart
+310
+#END
+#ALBUM
+softlyroatrio
+#END
+#ALBUM
+qwerty
+502
+baby shark
+nr(band)
+217
+501
+udaa
+sart
+310
+#END
+#ALBUM
+asdfg
+345
+love vibes
+dj snake
+278
+#END
